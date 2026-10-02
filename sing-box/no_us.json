@@ -3,6 +3,8 @@
   "rules": [
     {
       "domain_suffix": [
+        "wisunoportal.com",
+        "wisuno.com",
         "datadoghq.com",
         "e-futures.com",
         "force.com",
