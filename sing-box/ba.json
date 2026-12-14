@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "binance.com",
+        "binance.vision",
+        "binancefuture.com",
+        "binanceapis.com",
+        "binance.org",
+        "binance.us",
+        "binance.cloud",
+        "binance.info",
+        "binance.me",
+        "bnbstatic.com",
+        "bnbchain.org",
+        "saasexch.com",
+        "saasexch.cc"
+      ]
+    }
+  ]
+}
