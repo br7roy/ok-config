@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "dasho.xn--cp3a08l.com",
         "nat.qq.pw",
         "1ptba.com",
         "aabbccmdd.takfu.dev",
@@ -19,6 +20,7 @@
         "tracker.m-team.io"
       ],
       "domain_suffix": [
+        "xn--cp3a08l.com",
         "gh-proxy.com",
         "pqjc.site",
         "1ms.run",
